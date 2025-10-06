@@ -1,0 +1,26 @@
+<html>
+    <head><title>contact</title></head>
+    <body>
+        <h1>CONTACT</h1>
+        <p>Have questions, feedback, or suggestions? We’re here to help! Reach out to us through the details below and we’ll get back to you as soon as possible.</p>
+        
+        <form>
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" maxlength="15" placeholder="only characters"><br>
+            <label for="number">Number:</label><br>
+            <input type="tel" id="number" placeholder="only numbers" pattern="[0-9]{10}" required><br>
+            <label for="communication">Type og communication:</label>
+            <select id="communication" name="communication"><br>
+                <option value="sales">Sales</option><br>
+                <option value="service">service</option>
+                <option value="enquiry">enquiry</option>
+                <option value="advertisement">Advertisement</option><br>
+            </select>
+            <br>
+            <br>
+            <textarea rows = "5" cols = "50" name = "description">Description:</textarea><br>
+            <input type="submit" value="submit">
+        </form>
+        <button onclick="history.back()">Go Back</button><br><br>
+    </body>
+</html>
